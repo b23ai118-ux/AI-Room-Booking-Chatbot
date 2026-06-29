@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexStay AI - Your intelligent hotel room booking assistant. Book rooms instantly with AI-powered chat, real-time availability, and smart recommendations.">
+    <meta name="keywords" content="AI hotel booking, smart room reservation, chatbot booking, luxury hotel, NexStay">
+    <meta name="author" content="NexStay AI">
+    <meta property="og:title" content="NexStay AI – Intelligent Hotel Room Booking">
+    <meta property="og:description" content="Book your perfect room with our AI chatbot. Instant availability, smart recommendations, and seamless booking experience.">
+    <meta property="og:type" content="website">
+    <title>NexStay AI – Intelligent Hotel Room Booking</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-brain"></i></span>
+                <span class="logo-text">Nex<span class="accent">Stay</span> AI</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+                <li><a href="#features" class="nav-link" id="nav-features">Features</a></li>
+                <li><a href="#rooms" class="nav-link" id="nav-rooms">Rooms</a></li>
+                <li><a href="#chatbot" class="nav-link" id="nav-chatbot">Chatbot</a></li>
+                <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+                <li><a href="#booking" class="nav-btn-cta">Book Now</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-badge reveal">
+                <i class="fas fa-sparkles"></i> Powered by Advanced AI
+            </div>
+            <h1 class="hero-title reveal">
+                Book Your Perfect Room<br>
+                <span class="gradient-text">With AI Intelligence</span>
+            </h1>
+            <p class="hero-subtitle reveal">
+                Experience the future of hotel booking. Our AI chatbot understands your needs,
+                finds the best rooms, and completes your reservation in seconds — available 24/7.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#chatbot" class="btn-primary" id="heroBookBtn">
+                    <i class="fas fa-robot"></i> Chat & Book a Room
+                </a>
+                <a href="#rooms" class="btn-outline">
+                    <i class="fas fa-door-open"></i> Explore Rooms
+                </a>
+            </div>
+            <div class="hero-stats reveal">
+                <div class="stat">
+                    <span class="stat-num" data-target="15000">0</span><span>+</span>
+                    <p>Happy Guests</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="98">0</span><span>%</span>
+                    <p>Satisfaction Rate</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="6">0</span><span></span>
+                    <p>Room Categories</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="24">0</span><span>/7</span>
+                    <p>AI Support</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal">Why Choose Us</span>
+                <h2 class="section-title reveal">Powered by <span class="gradient-text">Smart AI</span></h2>
+                <p class="section-desc reveal">Our AI-driven platform makes hotel booking effortless, intelligent, and always available.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal" id="feature-chat">
+                    <div class="feature-icon-wrap" style="--icon-color: #6366f1;">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>AI Chat Assistance</h3>
+                    <p>Converse naturally with our AI. It understands your preferences and finds the ideal room match instantly.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+                <div class="feature-card reveal" id="feature-recommend">
+                    <div class="feature-icon-wrap" style="--icon-color: #8b5cf6;">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Smart Room Recommendations</h3>
+                    <p>AI analyzes your travel purpose, group size, and budget to recommend the most suitable accommodations.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+                <div class="feature-card reveal" id="feature-realtime">
+                    <div class="feature-icon-wrap" style="--icon-color: #06b6d4;">
+                        <i class="fas fa-clock-rotate-left"></i>
+                    </div>
+                    <h3>Real-Time Availability</h3>
+                    <p>See live room availability with instant updates. No more double bookings or outdated information.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+                <div class="feature-card reveal" id="feature-secure">
+                    <div class="feature-icon-wrap" style="--icon-color: #10b981;">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Secure Booking</h3>
+                    <p>Bank-level encryption and secure payment processing ensures your personal data stays protected.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+                <div class="feature-card reveal" id="feature-email">
+                    <div class="feature-icon-wrap" style="--icon-color: #f59e0b;">
+                        <i class="fas fa-envelope-circle-check"></i>
+                    </div>
+                    <h3>Email Confirmation</h3>
+                    <p>Receive instant booking confirmations with all details, QR codes, and check-in instructions.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+                <div class="feature-card reveal" id="feature-support">
+                    <div class="feature-icon-wrap" style="--icon-color: #ec4899;">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our AI never sleeps. Get instant answers and assistance any time of day, every day of the year.</p>
+                    <div class="feature-hover-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS SECTION ===== -->
+    <section class="rooms" id="rooms">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal">Our Accommodations</span>
+                <h2 class="section-title reveal">Explore Our <span class="gradient-text">Rooms & Suites</span></h2>
+                <p class="section-desc reveal">From cozy singles to opulent presidential suites — find the perfect space for your stay.</p>
+            </div>
+
+            <!-- Room Filter Tabs -->
+            <div class="room-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Rooms</button>
+                <button class="filter-btn" data-filter="available">Available</button>
+                <button class="filter-btn" data-filter="suite">Suites</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+            </div>
+
+            <div class="rooms-grid" id="roomsGrid">
+
+                <!-- Deluxe Room -->
+                <div class="room-card reveal" data-category="available" id="room-deluxe">
+                    <div class="room-img-wrap">
+                        <img src="images/deluxe_room.png" alt="Deluxe Room - Luxurious king-size bed with city view" loading="lazy">
+                        <span class="room-badge available">Available</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Deluxe Room</h3>
+                            <div class="room-price">
+                                <span class="price">$199</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> Up to 2 Guests
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-tv"></i> Smart TV</span>
+                            <span class="amenity"><i class="fas fa-snowflake"></i> AC</span>
+                            <span class="amenity"><i class="fas fa-mug-hot"></i> Breakfast</span>
+                        </div>
+                        <a href="#booking" class="btn-book" onclick="prefillRoom('Deluxe Room')">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Executive Suite -->
+                <div class="room-card reveal" data-category="suite available" id="room-executive">
+                    <div class="room-img-wrap">
+                        <img src="images/executive_suite.png" alt="Executive Suite - Spacious suite with panoramic city view" loading="lazy">
+                        <span class="room-badge available">Available</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Executive Suite</h3>
+                            <div class="room-price">
+                                <span class="price">$349</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> Up to 2 Guests
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-utensils"></i> Dining</span>
+                            <span class="amenity"><i class="fas fa-bath"></i> Jacuzzi</span>
+                            <span class="amenity"><i class="fas fa-concierge-bell"></i> Butler</span>
+                        </div>
+                        <a href="#booking" class="btn-book" onclick="prefillRoom('Executive Suite')">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Family Room -->
+                <div class="room-card reveal" data-category="available" id="room-family">
+                    <div class="room-img-wrap">
+                        <img src="images/family_room.png" alt="Family Room - Spacious room with two queen beds" loading="lazy">
+                        <span class="room-badge available">Available</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Family Room</h3>
+                            <div class="room-price">
+                                <span class="price">$279</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> Up to 4 Guests
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-tv"></i> Smart TV</span>
+                            <span class="amenity"><i class="fas fa-baby"></i> Kids Area</span>
+                            <span class="amenity"><i class="fas fa-mug-hot"></i> Breakfast</span>
+                        </div>
+                        <a href="#booking" class="btn-book" onclick="prefillRoom('Family Room')">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Conference Room -->
+                <div class="room-card reveal" data-category="business available" id="room-conference">
+                    <div class="room-img-wrap">
+                        <img src="images/conference_room.png" alt="Conference Room - Modern meeting room with presentation equipment" loading="lazy">
+                        <span class="room-badge available">Available</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Conference Room</h3>
+                            <div class="room-price">
+                                <span class="price">$499</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> Up to 20 Guests
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-projector"></i> Projector</span>
+                            <span class="amenity"><i class="fas fa-microphone"></i> AV System</span>
+                            <span class="amenity"><i class="fas fa-coffee"></i> Catering</span>
+                        </div>
+                        <a href="#booking" class="btn-book" onclick="prefillRoom('Conference Room')">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Premium Suite -->
+                <div class="room-card reveal" data-category="suite" id="room-premium">
+                    <div class="room-img-wrap">
+                        <img src="images/premium_suite.png" alt="Premium Suite - Luxurious presidential suite with ocean view" loading="lazy">
+                        <span class="room-badge booked">Booked</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Join Waitlist</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Premium Suite</h3>
+                            <div class="room-price">
+                                <span class="price">$699</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> Up to 3 Guests
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-hot-tub-person"></i> Jacuzzi</span>
+                            <span class="amenity"><i class="fas fa-martini-glass"></i> Minibar</span>
+                            <span class="amenity"><i class="fas fa-spa"></i> Spa Access</span>
+                        </div>
+                        <a href="#booking" class="btn-book btn-waitlist" onclick="prefillRoom('Premium Suite')">
+                            <i class="fas fa-clock"></i> Join Waitlist
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Single Room -->
+                <div class="room-card reveal" data-category="available" id="room-single">
+                    <div class="room-img-wrap">
+                        <img src="images/single_room.png" alt="Single Room - Cozy minimalist room with city view" loading="lazy">
+                        <span class="room-badge available">Available</span>
+                        <div class="room-overlay">
+                            <a href="#booking" class="btn-overlay">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-header">
+                            <h3>Single Room</h3>
+                            <div class="room-price">
+                                <span class="price">$99</span>
+                                <span class="per-night">/night</span>
+                            </div>
+                        </div>
+                        <div class="room-capacity">
+                            <i class="fas fa-user-group"></i> 1 Guest
+                        </div>
+                        <div class="room-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-tv"></i> Smart TV</span>
+                            <span class="amenity"><i class="fas fa-snowflake"></i> AC</span>
+                            <span class="amenity"><i class="fas fa-box"></i> Workspace</span>
+                        </div>
+                        <a href="#booking" class="btn-book" onclick="prefillRoom('Single Room')">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== AI CHATBOT SECTION ===== -->
+    <section class="chatbot-section" id="chatbot">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal">AI Assistant</span>
+                <h2 class="section-title reveal">Chat With Our <span class="gradient-text">AI Concierge</span></h2>
+                <p class="section-desc reveal">Ask anything — room availability, pricing, amenities. Our AI handles it all instantly.</p>
+            </div>
+            <div class="chatbot-wrapper reveal">
+                <div class="chatbot-card" id="chatbotCard">
+                    <!-- Chat Header -->
+                    <div class="chat-header">
+                        <div class="chat-avatar">
+                            <i class="fas fa-robot"></i>
+                            <span class="status-dot"></span>
+                        </div>
+                        <div class="chat-info">
+                            <h4>NexStay AI Concierge</h4>
+                            <span class="chat-status"><i class="fas fa-circle"></i> Online · Always available</span>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="chat-action-btn" id="clearChatBtn" title="Clear chat" aria-label="Clear chat">
+                                <i class="fas fa-rotate-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chat Messages Window -->
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message" id="welcomeMsg">
+                            <div class="message-avatar bot-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    👋 Hello! I'm your NexStay AI Concierge. I can help you find and book the perfect room. What are you looking for today?
+                                </div>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Suggested Queries -->
+                    <div class="chat-suggestions" id="chatSuggestions">
+                        <p class="suggestions-label">Quick Queries:</p>
+                        <div class="suggestions-wrap">
+                            <button class="suggestion-chip" onclick="sendSuggestion('Show available rooms')">
+                                <i class="fas fa-door-open"></i> Show available rooms
+                            </button>
+                            <button class="suggestion-chip" onclick="sendSuggestion('Book a deluxe room')">
+                                <i class="fas fa-bed"></i> Book a deluxe room
+                            </button>
+                            <button class="suggestion-chip" onclick="sendSuggestion('What is the cheapest room?')">
+                                <i class="fas fa-tag"></i> Cheapest room
+                            </button>
+                            <button class="suggestion-chip" onclick="sendSuggestion('Tell me about the conference room')">
+                                <i class="fas fa-briefcase"></i> Conference room
+                            </button>
+                            <button class="suggestion-chip" onclick="sendSuggestion('I need a family room')">
+                                <i class="fas fa-people-roof"></i> Family room
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Chat Input -->
+                    <div class="chat-input-area">
+                        <input type="text" id="chatInput" class="chat-input" placeholder="Ask me anything about our rooms..." aria-label="Chat message input" autocomplete="off">
+                        <button class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Chatbot Features Panel -->
+                <div class="chatbot-features-panel">
+                    <h3 class="panel-title">What can I help with?</h3>
+                    <ul class="panel-list">
+                        <li><i class="fas fa-check-circle"></i> Room availability & pricing</li>
+                        <li><i class="fas fa-check-circle"></i> Smart room recommendations</li>
+                        <li><i class="fas fa-check-circle"></i> Amenities & room details</li>
+                        <li><i class="fas fa-check-circle"></i> Check-in / Check-out info</li>
+                        <li><i class="fas fa-check-circle"></i> Special requests & offers</li>
+                        <li><i class="fas fa-check-circle"></i> Booking assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Hotel policies & FAQs</li>
+                    </ul>
+                    <div class="panel-stats">
+                        <div class="panel-stat">
+                            <span class="panel-stat-num">2s</span>
+                            <p>Avg. response time</p>
+                        </div>
+                        <div class="panel-stat">
+                            <span class="panel-stat-num">99%</span>
+                            <p>Query resolution</p>
+                        </div>
+                    </div>
+                    <a href="#booking" class="btn-primary btn-sm">
+                        <i class="fas fa-calendar-plus"></i> Go to Booking Form
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BOOKING FORM SECTION ===== -->
+    <section class="booking-section" id="booking">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal">Reserve Your Stay</span>
+                <h2 class="section-title reveal">Complete Your <span class="gradient-text">Booking</span></h2>
+                <p class="section-desc reveal">Fill in the details below and we'll confirm your reservation instantly.</p>
+            </div>
+            <div class="booking-wrapper reveal">
+                <form class="booking-form" id="bookingForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guestName"><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="guestName" name="guestName" placeholder="John Doe" required autocomplete="name">
+                            <span class="field-error" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="guestEmail"><i class="fas fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="guestEmail" name="guestEmail" placeholder="john@example.com" required autocomplete="email">
+                            <span class="field-error" id="emailError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guestPhone"><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" id="guestPhone" name="guestPhone" placeholder="+1 (555) 000-0000" required autocomplete="tel">
+                            <span class="field-error" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="roomType"><i class="fas fa-door-open"></i> Room Type *</label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">-- Select a Room --</option>
+                                <option value="Single Room">Single Room – $99/night</option>
+                                <option value="Deluxe Room">Deluxe Room – $199/night</option>
+                                <option value="Family Room">Family Room – $279/night</option>
+                                <option value="Executive Suite">Executive Suite – $349/night</option>
+                                <option value="Conference Room">Conference Room – $499/night</option>
+                                <option value="Premium Suite">Premium Suite – $699/night</option>
+                            </select>
+                            <span class="field-error" id="roomError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkinDate"><i class="fas fa-calendar-days"></i> Check-in Date *</label>
+                            <input type="date" id="checkinDate" name="checkinDate" required>
+                            <span class="field-error" id="checkinError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkoutDate"><i class="fas fa-calendar-check"></i> Check-out Date *</label>
+                            <input type="date" id="checkoutDate" name="checkoutDate" required>
+                            <span class="field-error" id="checkoutError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="numGuests"><i class="fas fa-users"></i> Number of Guests *</label>
+                            <input type="number" id="numGuests" name="numGuests" min="1" max="20" placeholder="2" required>
+                            <span class="field-error" id="guestsError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="specialRequests"><i class="fas fa-star"></i> Special Requests</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="1" placeholder="E.g. late check-in, extra pillows, wheelchair access..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-summary" id="formSummary" style="display:none;">
+                        <div class="summary-row"><span>Room:</span><span id="summaryRoom">-</span></div>
+                        <div class="summary-row"><span>Check-in:</span><span id="summaryCheckin">-</span></div>
+                        <div class="summary-row"><span>Check-out:</span><span id="summaryCheckout">-</span></div>
+                        <div class="summary-row total"><span>Estimated Total:</span><span id="summaryTotal">-</span></div>
+                    </div>
+                    <button type="submit" class="btn-submit" id="submitBookingBtn">
+                        <i class="fas fa-paper-plane"></i> Confirm Booking
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="booking-success" id="bookingSuccess" style="display:none;">
+                    <div class="success-icon"><i class="fas fa-circle-check"></i></div>
+                    <h3>Booking Confirmed! 🎉</h3>
+                    <p>Thank you! Your reservation has been received. A confirmation email with all details has been sent to your inbox.</p>
+                    <div class="booking-ref" id="bookingRef"></div>
+                    <button class="btn-primary" onclick="resetBookingForm()">
+                        <i class="fas fa-plus"></i> Make Another Booking
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag reveal">Get In Touch</span>
+                <h2 class="section-title reveal">Contact <span class="gradient-text">NexStay AI</span></h2>
+                <p class="section-desc reveal">Have questions? Our team is always ready to help. Reach us through any channel below.</p>
+            </div>
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info reveal">
+                    <div class="contact-info-card">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <h4>Our Address</h4>
+                                <p>123 Innovation Boulevard, Tech District,<br>San Francisco, CA 94102, USA</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:hello@nexstay.ai">hello@nexstay.ai</a></p>
+                                <p><a href="mailto:bookings@nexstay.ai">bookings@nexstay.ai</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p><a href="tel:+14155550100">+1 (415) 555-0100</a></p>
+                                <p><a href="tel:+14155550101">+1 (415) 555-0101</a></p>
+                            </div>
+                        </div>
+                        <!-- Social Media -->
+                        <div class="social-links">
+                            <a href="#" class="social-btn" id="social-twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" class="social-btn" id="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn" id="social-facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn" id="social-linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn" id="social-youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <!-- Map Placeholder -->
+                    <div class="map-placeholder">
+                        <div class="map-inner">
+                            <i class="fas fa-map-location-dot"></i>
+                            <p>NexStay AI Hotel</p>
+                            <span>123 Innovation Blvd, San Francisco, CA</span>
+                            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn-outline btn-sm">
+                                <i class="fas fa-diamond-turn-right"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <div class="contact-form-wrap reveal">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h3>Send Us a Message</h3>
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="contactName" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="contactEmail" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" name="contactSubject" placeholder="Booking inquiry, general question...">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="contactSubmitBtn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <div class="contact-success" id="contactSuccess" style="display:none;">
+                            <i class="fas fa-check-circle"></i> Message sent! We'll get back to you within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon"><i class="fas fa-brain"></i></span>
+                        <span class="logo-text">Nex<span class="accent">Stay</span> AI</span>
+                    </a>
+                    <p>The future of hotel booking is here. AI-powered concierge services for the modern traveler.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#chatbot">AI Chatbot</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Rooms -->
+                <div class="footer-col">
+                    <h4>Our Rooms</h4>
+                    <ul>
+                        <li><a href="#rooms">Single Room</a></li>
+                        <li><a href="#rooms">Deluxe Room</a></li>
+                        <li><a href="#rooms">Family Room</a></li>
+                        <li><a href="#rooms">Executive Suite</a></li>
+                        <li><a href="#rooms">Conference Room</a></li>
+                        <li><a href="#rooms">Premium Suite</a></li>
+                    </ul>
+                </div>
+                <!-- Legal & Contact -->
+                <div class="footer-col">
+                    <h4>Legal & Info</h4>
+                    <ul>
+                        <li><a href="#" id="privacyLink">Privacy Policy</a></li>
+                        <li><a href="#" id="termsLink">Terms & Conditions</a></li>
+                        <li><a href="#" id="cookieLink">Cookie Policy</a></li>
+                        <li><a href="#" id="refundLink">Refund Policy</a></li>
+                        <li><a href="#" id="faqLink">FAQs</a></li>
+                        <li><a href="#" id="sitemapLink">Sitemap</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="footer-col footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Get exclusive deals and AI-powered offers directly in your inbox.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="your@email.com" aria-label="Newsletter email">
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess" style="display:none;">
+                        <i class="fas fa-check"></i> Subscribed! Welcome aboard.
+                    </div>
+                    <div class="footer-contact-info">
+                        <p><i class="fas fa-envelope"></i> hello@nexstay.ai</p>
+                        <p><i class="fas fa-phone"></i> +1 (415) 555-0100</p>
+                        <p><i class="fas fa-location-dot"></i> San Francisco, CA</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexStay AI. All rights reserved. Designed for AWS deployment.</p>
+                <p class="footer-tech">Built with <i class="fas fa-heart" style="color:#f43f5e;"></i> using HTML5, CSS3 &amp; Vanilla JS</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ===== MODAL (Legal Pages) ===== -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-box" id="modalBox">
+            <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fas fa-xmark"></i></button>
+            <h3 id="modalTitle"></h3>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/chatbot.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

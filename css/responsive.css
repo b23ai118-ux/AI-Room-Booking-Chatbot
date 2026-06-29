@@ -1,0 +1,274 @@
+/* =========================================
+   NEXSTAY AI – RESPONSIVE STYLESHEET
+   Tablet & Mobile Breakpoints
+   ========================================= */
+
+/* ===== LARGE DESKTOP (1440px+) ===== */
+@media (min-width: 1440px) {
+    :root { --navbar-h: 80px; }
+
+    .section-container { padding: 120px 48px; }
+
+    .hero-title { font-size: 5.5rem; }
+}
+
+/* ===== DESKTOP (1024px - 1279px) ===== */
+@media (max-width: 1279px) {
+    .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr 1fr;
+        gap: 36px;
+    }
+
+    .footer-newsletter { grid-column: 1 / -1; }
+    .footer-newsletter .newsletter-form { max-width: 400px; }
+}
+
+/* ===== TABLET LARGE (1024px) ===== */
+@media (max-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rooms-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chatbot-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .chatbot-features-panel {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .panel-title { grid-column: 1 / -1; margin-bottom: 0; }
+    .panel-list { grid-column: 1; }
+    .panel-stats { grid-column: 2; }
+    .chatbot-features-panel > .btn-primary { grid-column: 1 / -1; justify-self: center; }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand { grid-column: 1 / -1; }
+}
+
+/* ===== TABLET (768px) ===== */
+@media (max-width: 768px) {
+    /* Navbar */
+    .hamburger { display: flex; }
+
+    .nav-menu {
+        position: fixed;
+        top: var(--navbar-h);
+        left: 0;
+        right: 0;
+        background: rgba(5,7,20,0.97);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+        gap: 4px;
+        transform: translateY(-110%);
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 999;
+    }
+
+    .nav-menu.open { transform: translateY(0); }
+
+    .nav-link {
+        padding: 12px 16px;
+        font-size: 1rem;
+    }
+
+    .nav-btn-cta {
+        text-align: center;
+        margin-top: 8px;
+        padding: 14px;
+        border-radius: 12px;
+    }
+
+    /* Hero */
+    .hero-title { font-size: clamp(2rem, 8vw, 3.5rem); }
+    .hero-subtitle { font-size: 1rem; }
+
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .hero-actions a { text-align: center; justify-content: center; }
+
+    .hero-stats {
+        padding: 16px 20px;
+        gap: 0;
+        flex-wrap: wrap;
+    }
+
+    .stat { padding: 8px 16px; flex: 1; min-width: 100px; }
+
+    .stat-divider {
+        display: none;
+    }
+
+    /* Section spacing */
+    .section-container { padding: 72px 20px; }
+    .section-title { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+
+    /* Features */
+    .features-grid { grid-template-columns: 1fr; gap: 16px; }
+    .feature-card { padding: 28px 24px; }
+
+    /* Rooms */
+    .rooms-grid { grid-template-columns: 1fr; }
+    .room-filters { gap: 8px; }
+    .filter-btn { padding: 8px 16px; font-size: 0.85rem; }
+
+    /* Chatbot */
+    .chat-messages { height: 320px; }
+
+    .chatbot-features-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-title { grid-column: auto; }
+    .panel-list { grid-column: auto; }
+    .panel-stats { grid-column: auto; }
+    .chatbot-features-panel > .btn-primary { grid-column: auto; justify-self: stretch; }
+
+    .suggestions-wrap {
+        gap: 6px;
+    }
+
+    .suggestion-chip { font-size: 0.78rem; padding: 6px 12px; }
+
+    /* Booking */
+    .booking-form { padding: 28px 20px; }
+    .form-row { grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
+
+    /* Contact */
+    .contact-info-card { padding: 28px 24px; }
+    .contact-form-wrap { padding: 28px 20px; }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+    }
+}
+
+/* ===== MOBILE (480px) ===== */
+@media (max-width: 480px) {
+    :root { --navbar-h: 64px; }
+
+    /* Hero */
+    .hero-badge { font-size: 11px; padding: 6px 14px; }
+    .hero-title { font-size: 2rem; letter-spacing: -0.5px; }
+    .hero-subtitle { font-size: 0.95rem; }
+
+    .hero-stats {
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .stat { padding: 0; }
+    .stat-num { font-size: 1.8rem; }
+
+    /* Section */
+    .section-container { padding: 60px 16px; }
+    .section-title { font-size: 1.7rem; }
+    .section-desc { font-size: 0.95rem; }
+    .section-tag { font-size: 11px; }
+
+    /* Rooms */
+    .room-img-wrap { height: 180px; }
+    .room-info { padding: 18px; }
+    .room-header h3 { font-size: 1rem; }
+    .room-price .price { font-size: 1.2rem; }
+
+    /* Chatbot */
+    .chat-messages { height: 280px; padding: 16px; }
+    .chat-input-area { padding: 12px 14px; gap: 8px; }
+    .chat-input { font-size: 0.88rem; padding: 10px 14px; }
+    .chat-send-btn { width: 40px; height: 40px; }
+    .chat-header { padding: 16px; }
+
+    /* Features */
+    .feature-icon-wrap { width: 52px; height: 52px; font-size: 1.3rem; }
+
+    /* Booking form */
+    .booking-form { padding: 24px 16px; }
+    .booking-success { padding: 40px 24px; }
+
+    /* Contact */
+    .contact-info-card { padding: 24px 18px; }
+    .contact-form-wrap { padding: 24px 18px; }
+
+    /* Back to top */
+    .back-to-top { width: 42px; height: 42px; bottom: 20px; right: 20px; }
+
+    /* Footer */
+    .footer-grid { gap: 28px; }
+    .footer-brand p { font-size: 0.85rem; }
+
+    .navbar { padding: 0 16px; }
+
+    /* Nav logo on mobile */
+    .logo-text { font-size: 1.2rem; }
+    .logo-icon { width: 36px; height: 36px; font-size: 1rem; }
+}
+
+/* ===== VERY SMALL MOBILE (360px) ===== */
+@media (max-width: 360px) {
+    .hero-title { font-size: 1.75rem; }
+
+    .hero-actions .btn-primary,
+    .hero-actions .btn-outline { padding: 12px 20px; font-size: 0.9rem; }
+
+    .room-amenities { gap: 6px; }
+    .amenity { font-size: 0.72rem; padding: 3px 8px; }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    .navbar, .back-to-top, .chatbot-section, .hero-particles,
+    .hero-scroll-indicator, .modal-overlay { display: none; }
+
+    body { background: white; color: black; }
+
+    .section-container { padding: 40px 20px; }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal { opacity: 1; transform: none; }
+    .hero-particle { display: none; }
+}
+
+/* ===== HIGH CONTRAST ===== */
+@media (prefers-contrast: high) {
+    :root {
+        --color-border: rgba(255,255,255,0.2);
+        --text-secondary: #d1d5db;
+        --text-muted: #9ca3af;
+    }
+}
